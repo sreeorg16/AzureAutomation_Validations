@@ -16,14 +16,13 @@ foreach ($repo in $jsonContent.repositories) {
 
     # Extract repo name from source URL
     $repoName = ($sourceUrl -split '/_git/')[1]
-
     # Clone the main branch from the source repository using PAT
-    $sourceUrlWithToken = $sourceUrl -replace "https://", "https://$(Source_PATToken)@"
+    $sourceUrlWithToken = $sourceUrl -replace "https://", "https://$env:Source_PATToken@"
     git clone --branch main --single-branch $sourceUrlWithToken
     Set-Location -Path $repoName
 
     # Add the target repository as a remote using PAT
-    $targetUrlWithToken = $targetUrl -replace "https://", "https://$(Target_PATToken)@"
+    $targetUrlWithToken = $targetUrl -replace "https://", "https://$env:Target_PATToken@"
     git remote add target $targetUrlWithToken
 
     # Push the main branch to the target repository
