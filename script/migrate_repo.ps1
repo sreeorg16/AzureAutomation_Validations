@@ -30,10 +30,10 @@ foreach ($repo in $jsonContent.repositories) {
 
     
 # Fetch and push the specified branches
-   foreach ($branch in $branches) {
-    git fetch origin ${branch}:${branch}
-    git push target $branch
-    }
+   #foreach ($branch in $branches) {
+    #git fetch origin ${branch}:${branch}
+    #git push target $branch
+    #}
     
 
     # Clean up
