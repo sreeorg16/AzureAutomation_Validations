@@ -1,7 +1,7 @@
 {
     "repositories": [
       {
-        "sourceUrl": "https://dev.azure.com/sreevardhana/sreetest1/_git/Target1AzurePrep",
+        "sourceUrl": "https://dev.azure.com/sreevardhana/sreetest1/_git/AzureAutomation",
         "targetUrl": "https://sreetestdemo.visualstudio.com/Azure%20Preparation/_git/Target1"
       }
     ]
