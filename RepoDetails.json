@@ -1,0 +1,9 @@
+{
+    "repositories": [
+      {
+        "sourceUrl": "https://sreetestdemo.visualstudio.com/Azure%20Preparation/_git/Azure%20Preparation",
+        "targetUrl": "https://dev.azure.com/sreevardhana/sreetest1/_git/Target1AzurePrep"
+      }
+    ]
+  }
+  
