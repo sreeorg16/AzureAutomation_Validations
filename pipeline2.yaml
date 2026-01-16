@@ -19,13 +19,15 @@ stages:
   jobs:
   - job: ImportJob
     steps:
-    - task: PowerShell@2
-      inputs:
-        targetType: 'filePath'
-        filePath: '$(Build.SourcesDirectory)/script/migrate_repo.ps1'
-        arguments: ''
-        pwsh: true
-      env:
-        Source_PATToken: $(Source_PATToken)
-        Target_PATToken: $(Target_PATToken)
-      displayName: 'Run Import Script'
+    - script: echo "Build stage ejecutado"
+      displayName: 'Build step'
+    # - task: PowerShell@2
+    #   inputs:
+    #     targetType: 'filePath'
+    #     filePath: '$(Build.SourcesDirectory)/script/migrate_repo.ps1'
+    #     arguments: ''
+    #     pwsh: true
+    #   env:
+    #     Source_PATToken: $(Source_PATToken)
+    #     Target_PATToken: $(Target_PATToken)
+    #   displayName: 'Run Import Script'
