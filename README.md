@@ -3,7 +3,7 @@ TODO: Give a short introduction of your project. Let this section explain the ob
 
 Test1
 Test2
-Test3
+Test3 ----
 
 # Getting Started
 TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
